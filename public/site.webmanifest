@@ -1,0 +1,10 @@
+{
+  "name": "Studio — AI Creative Workspace",
+  "short_name": "Studio",
+  "description": "A local creative workspace demo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#faf9f6",
+  "icons": [{ "src": "/studio-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
